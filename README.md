@@ -48,12 +48,6 @@ A work-life operating system you host yourself. Documents, projects, planning, t
 
 The server is the Python standard library. The browser code is hand-written JavaScript. No framework, no package manager, no bundler—and a build gate fails the entire repository if a runtime dependency appears.
 
-| | | |
-|---|---|---|
-| **1,337** commits | **78,378** lines of product code | **325** automated gates |
-| **62** active days | **20,615** lines of design system | **241** test suites |
-| Since 2 June 2026 | **26,390** lines of audit tooling | **0** runtime dependencies |
-
 **Ten modules:** documents and block editor, work board, daily planning, projects and issues, life trackers, time accounting, link graph, and command palette—with local-model querying and focus sessions in design.
 
 Two engineering guarantees I care about more than the feature list:
